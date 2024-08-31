@@ -181,6 +181,10 @@ scripts\252003173.txt:
 
 denpa2021_nemopero.mp4
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8IZiKn0o-gQ?si=GexNxj52oqkntmWO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+[![denpa2021_nemopero](https://img.youtube.com/vi/8IZiKn0o-gQ/0.jpg)](https://www.youtube.com/watch?v=8IZiKn0o-gQ)
+
 ```
 scripts\719102399.txt:
   2  # bgm "stop"
