@@ -28,10 +28,6 @@ earth_prologue_4.mp4
 
 https://github.com/user-attachments/assets/1639f983-54b0-4405-a7e9-233f7d740da6
 
-earth_endroll.mp4
-
-https://github.com/user-attachments/assets/031e182e-b38f-46b9-af09-c42921678e37
-
 # [ストーリークエスト](https://github.com/laqieer/PotK-story-scripts/blob/main/pages/StoryPlaybackStoryDetail.md)
 
 ## 天上編オープニングムービー
@@ -277,3 +273,7 @@ scripts\907100003.txt:
   498: # movieplay "earth_endroll" "unskip"
   499  # waitandnext 0.3
 ```
+
+earth_endroll.mp4
+
+https://github.com/user-attachments/assets/031e182e-b38f-46b9-af09-c42921678e37
